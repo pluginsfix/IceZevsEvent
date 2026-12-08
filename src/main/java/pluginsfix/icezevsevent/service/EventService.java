@@ -80,7 +80,7 @@ public final class EventService {
     }
 
     public boolean startEvent() {
-        if (isRunning()) return false;
+        if (isRunning() || EventCoordinator.isAnyOtherEventActive(plugin)) return false;
 
         World world = Bukkit.getWorld(config.worldName());
         if (world == null) {

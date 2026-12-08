@@ -49,7 +49,7 @@ public final class ScheduleService {
     }
 
     private void checkSchedule() {
-        if (eventService.isRunning()) return;
+        if (eventService.isRunning() || EventCoordinator.isAnyOtherEventActive(plugin)) return;
 
         ZoneId zoneId;
         try {

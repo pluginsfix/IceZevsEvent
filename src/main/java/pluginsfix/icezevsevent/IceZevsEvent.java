@@ -104,4 +104,8 @@ public final class IceZevsEvent extends JavaPlugin {
         this.scheduleService = new ScheduleService(this, eventConfig, eventService, actionExecutor);
         this.scheduleService.start();
     }
+
+    public EventService getEventService() {
+        return eventService;
+    }
 }
