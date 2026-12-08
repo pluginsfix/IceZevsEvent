@@ -48,3 +48,21 @@ drops:
     - material: BOW
       amount: 1
       chance: 25.0
+    - material: ANCIENT_DEBRIS
+      amount: 3
+      chance: 30.0
+    - material: OBSIDIAN
+      amount: 16
+      chance: 50.0
+    - material: TNT
+      amount: 8
+      chance: 45.0
+    - material: END_CRYSTAL
+      amount: 4
+      chance: 20.0
+    - material: EMERALD_BLOCK
+      amount: 2
+      chance: 25.0
+    - material: ENDER_PEARL
+      amount: 8
+      chance: 55.0
